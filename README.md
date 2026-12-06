@@ -30,7 +30,7 @@ that was fun to figure out, but it's just ifs again.
 
 ##  ࣪𖤐ART
 
-All the backgrounds that are visibely drawn are drawn by me. I did not put 100% effort into the (as you can clearly see) bcuz I wanted to be fast... The arts still look questionable AND it took me a while T-T. The few that arent art drawn by me are f2u photos from unsplash. (some are a bit photoshopped).
+All the backgrounds that are visibely drawn are drawn by me. I did not put 100% effort into the (as you can clearly see) bcuz I wanted to be fast... The arts still look questionable AND it took me a while T-T. The photo on the first page is from Unsplash and later edited by me.
 
 ---
 

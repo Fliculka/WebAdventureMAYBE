@@ -3,7 +3,9 @@ body {
     background-size: cover;
     text-align: center;
 }
-
+.dark {
+    background-color: #1b1a1a;
+}
 .start {
     background-image: url(Fieldsbg.png);
 }
@@ -33,6 +35,9 @@ body {
 }
 .god {
     background-image: url(god.png);
+}
+.shed {
+    background-image: url(shed.png);
 }
 p {
         margin: auto;
