@@ -67,3 +67,6 @@ button:hover {
     border-style: none;
     top: 30rem;
 }
+#WaterCollected {
+    display: none;
+}

@@ -33,6 +33,11 @@ function TakeFood2() {
     document.getElementById("disappear2").style.display = "none";  
     document.getElementById("disappear3").style.display = "none"; 
 }
+function TakeRope2() {
+    localStorage.setItem("rope", "true");
+    document.getElementById("takerope").style.display = "none"; 
+    document.getElementById("disappear6").style.display = "none"; 
+}
 function Book() {
     window.location.href = "second.html";
     localStorage.setItem("hoe", "false");
@@ -84,5 +89,58 @@ function CollectedFood() {
     if (food === "true")
     {
         document.getElementById("divDisappear").style.display = "none";
+    }
+}
+function ForestTwo() {
+    window.location.href = "forest-two.html"
+}
+function ForestThree() {
+    window.location.href = "forest-final.html"
+}
+
+function ForestMain() {
+    let food = localStorage.getItem("food");
+    let bearfed = localStorage.getItem("bearfed");
+
+    if (bearfed === "true") {
+        document.getElementById("bear").style.display = "none";
+        document.getElementById("afterBear").style.display = "inline-block";
+        document.getElementById("disappear5").style.display = "none";
+    }
+    else if (food === "true")
+    {
+        document.getElementById("bear").style.display = "inline-block";
+        document.getElementById("disappear5").style.display = "none";
+    }
+}
+function FeedTheBear() {
+    window.location.href = "forest-final.html"
+    localStorage.setItem("bearfed", "true");
+
+}
+function HolyWaterBucket() {
+    localStorage.setItem("bucket", "true");
+    document.getElementById("waterBucket").style.display = "none";
+}
+
+function BucketCollected() {
+    let bucket = localStorage.getItem("bucket");
+
+    if (bucket === "true")
+    {
+        document.getElementById("waterBucket").style.display = "none";
+        document.getElementById("WaterCollected").style.display = "inline-block";
+    }
+}
+function Shed() {
+    window.location.href = "shed.html"
+}
+function ShedMain() {
+    let rope = localStorage.getItem("rope")
+
+    if (rope === "true")
+    {
+        document.getElementById("takerope").style.display = "none";
+        document.getElementById("disappear6").style.display = "none";
     }
 }
