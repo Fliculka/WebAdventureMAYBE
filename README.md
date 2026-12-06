@@ -34,6 +34,10 @@ All the backgrounds that are visibely drawn are drawn by me. I did not put 100% 
 
 ---
 
+# GAME SPOILERS BELOW
+
+---
+
 ##  ࣪𖤐Walkthrough - If you're stuck (I don't think it's hard, but just to be sure)
 
 ⋆˚࿔ You click on the buttn to go advennture\

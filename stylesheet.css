@@ -31,6 +31,9 @@ body {
 .forestFinal {
     background-image: url(forestFinal.png);
 }
+.god {
+    background-image: url(god.png);
+}
 p {
         margin: auto;
         margin-top: 1rem;
