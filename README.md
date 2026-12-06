@@ -5,7 +5,7 @@ a lil web adventure game, in which you, as a poor farmer who's wheat died, need 
 
 ## ⋆˚࿔LINK
 
-[Imagine this is a link for now-](https://farmersadventure.netlify.app/index.html)
+https://farmersadventure.netlify.app/index.html
 
 ---
 
