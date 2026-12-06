@@ -36,21 +36,21 @@ All the backgrounds that are visibely drawn are drawn by me. I did not put 100% 
 
 ##  ࣪𖤐Walkthrough - If you're stuck (I don't think it's hard, but just to be sure)
 
-⋆˚࿔ You click on the buttn to go advennture
-⋆˚࿔ At the house you can either pick food or rope (or nothing)
-⋆˚࿔ Go Adventure
-⋆˚࿔ If you didn't pick anything up at home, go to the shed and then to the mountain
-⋆˚࿔ if you picked rope, you can go to the mountain immidietaly
-⋆˚࿔ If you picked food, go to the forest, finish the forest and go to the shed.
-⋆˚࿔ After completing both mountain and forest, go back to the crossroads.
-⋆˚࿔ Talk to the stranger
-⋆˚࿔ Go to the shed
-⋆˚࿔ Go through the hole and the tunnels
-⋆˚࿔ Don't make the entitiy in the cave mad
-⋆˚࿔ get the artefact
-⋆˚࿔ go back to the crossroads
-⋆˚࿔ talk to the stranger
-⋆˚࿔ go talk to god
+⋆˚࿔ You click on the buttn to go advennture\
+⋆˚࿔ At the house you can either pick food or rope (or nothing)\
+⋆˚࿔ Go Adventure\
+⋆˚࿔ If you didn't pick anything up at home, go to the shed and then to the mountain\
+⋆˚࿔ if you picked rope, you can go to the mountain immidietaly\
+⋆˚࿔ If you picked food, go to the forest, finish the forest and go to the shed.\
+⋆˚࿔ After completing both mountain and forest, go back to the crossroads.\
+⋆˚࿔ Talk to the stranger\
+⋆˚࿔ Go to the shed\
+⋆˚࿔ Go through the hole and the tunnels\
+⋆˚࿔ Don't make the entitiy in the cave mad\
+⋆˚࿔ get the artefact\
+⋆˚࿔ go back to the crossroads\
+⋆˚࿔ talk to the stranger\
+⋆˚࿔ go talk to god\
 ⋆˚࿔ enjoy your harvest :]
 
 
@@ -58,4 +58,4 @@ All the backgrounds that are visibely drawn are drawn by me. I did not put 100% 
 
 <img width="297" height="533" alt="Aaa" src="https://github.com/user-attachments/assets/9c702e99-bbf0-44a2-8a0d-ff84a848192d" />
 
---------------- FishyDrawer [Fliculka] -----------------
+---------- FishyDrawer [Fliculka] ------------
