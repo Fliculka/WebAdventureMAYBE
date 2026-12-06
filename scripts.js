@@ -147,8 +147,14 @@ function ShedMain() {
 function Stranger() {
     let hoe = localStorage.getItem("hoe");
     let bucket = localStorage.getItem("bucket");
+    let shovel = localStorage.getItem("shovel")
 
-    if (hoe === "true" && bucket === "true")
+    if (hoe === "true" && bucket === "true" && shovel === "true")
+    {
+        document.getElementById("artefactsCheck2").style.display = "inline-block";
+    }
+
+    else if (hoe === "true" && bucket === "true")
     {
         document.getElementById("artefactsCheck1").style.display = "inline-block";
     }
@@ -167,11 +173,127 @@ function TunnelTwo() {
     window.location.href = "tunnel-two.html";
 }
 function Cave() {
-    window.location.href = "cave.html";
+    let shovel = localStorage.getItem("shovel");
+
+    if (shovel === "true") {
+        window.location.href = "good.html";
+    }
+    else {
+        window.location.href = "cave.html";
+    }
 }
 function Bad() {
     window.location.href = "bad.html";
 }
 function Good() {
     window.location.href = "good.html";
+}
+function Shovel() {
+    localStorage.setItem("shovel", "true");
+    document.getElementById("shovel").style.display = "none";
+    document.getElementById("shovelNOTcollected").style.display = "none";
+    document.getElementById("shovelcollected").style.display = "inline-block";
+}
+function CaveMain() {
+    let shovel = localStorage.getItem("shovel")
+
+    if (shovel === "true")
+    {
+        document.getElementById("shovel").style.display = "none";
+        document.getElementById("shovelNOTcollected").style.display = "none";
+        document.getElementById("shovelcollected").style.display = "inline-block";
+    }
+}
+function GoToStranger2() {
+    window.location.href = "stranger2.html"
+}
+function FIGHTGOD() {
+    window.location.href = "god.html"
+}
+function Field() {
+    window.location.href = "field.html"
+}
+function Wheat1() {
+    document.getElementById("Wheat1").style.display = "none";
+}
+function Wheat2() {
+    document.getElementById("Wheat2").style.display = "none";
+}
+function Wheat3() {
+    document.getElementById("Wheat3").style.display = "none";
+}
+function Wheat4() {
+    document.getElementById("Wheat4").style.display = "none";
+}
+function Wheat5() {
+    document.getElementById("Wheat5").style.display = "none";
+}
+function Wheat6() {
+    document.getElementById("Wheat6").style.display = "none";
+}
+function Wheat7() {
+    document.getElementById("Wheat7").style.display = "none";
+}
+function Wheat8() {
+    document.getElementById("Wheat8").style.display = "none";
+}
+function Wheat9() {
+    document.getElementById("Wheat9").style.display = "none";
+}
+function WheatA() {
+    document.getElementById("WheatA").style.display = "none";
+}
+function WheatA1() {
+    document.getElementById("WheatA1").style.display = "none";
+}
+function WheatA2() {
+    document.getElementById("WheatA2").style.display = "none";
+}
+function WheatA3() {
+    document.getElementById("WheatA3").style.display = "none";
+}
+function WheatA4() {
+    document.getElementById("WheatA4").style.display = "none";
+}
+function WheatA5() {
+    document.getElementById("WheatA5").style.display = "none";
+}
+function WheatA6() {
+    document.getElementById("WheatA6").style.display = "none";
+}
+function WheatA7() {
+    document.getElementById("WheatA7").style.display = "none";
+}
+function WheatA8() {
+    document.getElementById("WheatA8").style.display = "none";
+}
+function WheatA9() {
+    document.getElementById("WheatA9").style.display = "none";
+}
+function WheatB() {
+    document.getElementById("WheatB").style.display = "none";
+}
+function WheatB1() {
+    document.getElementById("WheatB1").style.display = "none";
+}
+function WheatB2() {
+    document.getElementById("WheatB2").style.display = "none";
+}
+function WheatB3() {
+    document.getElementById("WheatB3").style.display = "none";
+}
+function WheatB4() {
+    document.getElementById("WheatB4").style.display = "none";
+}
+function WheatB5() {
+    document.getElementById("WheatB5").style.display = "none";
+}
+function WheatB6() {
+    document.getElementById("WheatB6").style.display = "none";
+}
+function WheatB7() {
+    document.getElementById("WheatB7").style.display = "none";
+}
+function WheatB8() {
+    document.getElementById("WheatB8").style.display = "none";
 }
