@@ -1,8 +1,11 @@
 #  ࣪𖤐WebAdventure
 
+a lil web adventure game, in which you, as a poor farmer who's wheat died, need to bring 3 mythical artefacts to the harvest god for them to grant you a good harvest and return fertility to the cursed land.
+
+
 ## ⋆˚࿔LINK
 
-Imagine this is a link for now-
+https://farmersadventure.netlify.app/index.html
 
 ---
 
